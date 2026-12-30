@@ -1,4 +1,8 @@
 
+<div align="center">
+  <img src="assets/banner.gif" alt="Banner animado de un agujero negro" width="100%" />
+</div>
+
 # 👾 Alejandro Flores Morales
 
 <div align="center">
