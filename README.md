@@ -40,15 +40,6 @@ A place to share my profile, projects, skills, and growth as a developer.
 
 </div>
 
-| Sección | Contenido |
-|---|---|
-| 🏠 Inicio | Presentación personal |
-| 👨‍💻 Acerca de mí | Perfil y trayectoria |
-| 🚀 Proyectos | Trabajos y desarrollos |
-| ⚙️ Servicios | Servicios y habilidades |
-| 📝 Blog | Ideas, conocimientos y tecnología |
-| 📩 Contacto | Conectemos y trabajemos juntos |
-
 ## 💻 Tecnologías | Technologies
 
 <div align="center">
