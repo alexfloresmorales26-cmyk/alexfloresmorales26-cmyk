@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/banner-alejandro-soft.gif" alt="Banner panorámico animado con el nombre Alejandro en dorado suave" width="100%" />
+<img src="./assets/banner-alejandro-difuminado.gif" alt="Banner panorámico animado con el nombre Alejandro en dorado difuminado" width="100%" />
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=C9A227&center=true&vCenter=true&width=700&lines=Estudiante+de+Ingenier%C3%ADa+en+Sistemas;Explorando+Python%2C+Java%2C+C%2B%2B+y+React;Linux+%26+Open+Source;Aprendiendo+y+creando+cada+d%C3%ADa" alt="Texto animado: estudiante de sistemas, explorando tecnologías y aprendiendo cada día" />
 
