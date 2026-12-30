@@ -1,137 +1,92 @@
-
-<div align="center">
-  <img src="assets/banner.gif" alt="Banner animado de un agujero negro" width="100%" />
-</div>
-
-# 👾 Alejandro Flores Morales
-
 <div align="center">
 
-### ⚡ Estudiante de Ingeniería en Sistemas Computacionales
+<img src="./assets/banner.gif" alt="Banner animado de un agujero negro" width="100%" />
 
-**Software Developer | Linux Enthusiast | Tech Explorer | AI Enthusiast**
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=C9A227&center=true&vCenter=true&width=700&lines=Estudiante+de+Ingenier%C3%ADa+en+Sistemas;Explorando+Python%2C+Java%2C+C%2B%2B+y+React;Linux+%26+Open+Source;Aprendiendo+y+creando+cada+d%C3%ADa" alt="Texto animado: estudiante de sistemas, explorando tecnologías y aprendiendo cada día" />
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=19&pause=1000&color=00F0FF&center=true&vCenter=true&width=650&lines=%3E+Ingenier%C3%ADa+en+Sistemas+%F0%9F%92%BB;%3E+Explorando+Python%2C+Java%2C+C%2B%2B+y+React+%F0%9F%9A%80;%3E+Linux+%26+Open+Source+%F0%9F%90%A7;%3E+Learning+something+new+every+day+%F0%9F%8E%AE" alt="Typing SVG" />
+*Código, curiosidad y aprendizaje continuo.*
 
 </div>
 
 ---
 
-## 🕹️ Sobre mí
+## 🌙 Sobre mí | About me
 
-- 🎓 **Carrera:** Ingeniería en Sistemas Computacionales.
-- 💻 **Intereses:** Desarrollo de software, backend, desarrollo web y algoritmos.
-- 🤖 **Explorando:** Inteligencia Artificial y nuevas tecnologías.
-- 🐧 **Sistema favorito:** Linux.
-- ⚙️ **Objetivo:** Desarrollar soluciones eficientes, escalables e innovadoras.
-- 🎮 **Side Quest:** Gaming, tecnología y resolución de problemas.
+🇲🇽 Estudiante de Ingeniería en Sistemas Computacionales, interesado en el desarrollo de software, backend, desarrollo web, algoritmos e inteligencia artificial.
 
----
+🇺🇸 Computer Systems Engineering student interested in software development, backend, web development, algorithms, and artificial intelligence.
 
-## 🌐 Mi Blog Personal
+- 🐧 **Sistema favorito | Favorite OS:** Linux
+- ⚙️ **Objetivo | Goal:** Crear soluciones eficientes, escalables e innovadoras.
+- 🎮 **Fuera del código | Beyond coding:** Gaming, tecnología y resolución de problemas.
+
+## 🌐 Portafolio | Portfolio
 
 <div align="center">
 
-### 💻 Bienvenido a mi espacio digital
+### 💻 Mi espacio digital | My digital space
 
-**Un poco sobre mí, mis proyectos y mi camino en el desarrollo de software.**
+Un espacio para compartir mi perfil, proyectos, habilidades y evolución como desarrollador.
 
-He creado mi propio espacio digital para compartir mi perfil profesional, mostrar mis proyectos, presentar mis habilidades y documentar mi evolución como desarrollador.
+A place to share my profile, projects, skills, and growth as a developer.
 
 <br/>
 
 <a href="https://portfolio-web-phi-five-75.vercel.app/es/acerca">
-<img src="https://img.shields.io/badge/🚀_VISITAR_MI_PORTAFOLIO-00CFE8?style=for-the-badge&logo=vercel&logoColor=black" alt="Visitar portafolio" />
+<img src="https://img.shields.io/badge/🚀_VISITAR_MI_PORTAFOLIO-C9A227?style=for-the-badge&logo=vercel&logoColor=black" alt="Visitar mi portafolio" />
 </a>
 
 <br/><br/>
 
-| 🌐 Sección | 📝 Descripción |
+</div>
+
+| Sección | Contenido |
 |---|---|
-| 🏠 Inicio | Mi presentación personal |
-| 👨‍💻 Acerca de mí | Mi perfil y trayectoria |
-| 🚀 Proyectos | Mis trabajos y desarrollos |
-| ⚙️ Servicios | Mis servicios y habilidades |
+| 🏠 Inicio | Presentación personal |
+| 👨‍💻 Acerca de mí | Perfil y trayectoria |
+| 🚀 Proyectos | Trabajos y desarrollos |
+| ⚙️ Servicios | Servicios y habilidades |
 | 📝 Blog | Ideas, conocimientos y tecnología |
 | 📩 Contacto | Conectemos y trabajemos juntos |
 
-</div>
-
----
-
-## 🛠️ Technologies & Tools
+## 💻 Tecnologías | Technologies
 
 <div align="center">
 
-### 💻 Technologies
-
-<img src="https://skillicons.dev/icons?i=python,java,cpp,c,js,ts,html,css,react,nodejs&theme=dark" />
-
-### ⚙️ Tools
-
-<img src="https://skillicons.dev/icons?i=linux,bash,git,github,vscode,docker,postman,mysql,postgres&theme=dark" />
+<img src="https://skillicons.dev/icons?i=python,java,cpp,c,js,ts,html,css,react,nodejs,linux,bash,git,github,vscode,docker,postman,mysql,postgres&theme=dark" alt="Python, Java, C++, C, JavaScript, TypeScript, HTML, CSS, React, Node.js, Linux, Bash, Git, GitHub, VS Code, Docker, Postman, MySQL y PostgreSQL" />
 
 </div>
 
-### 📊 Technologies & Tools
-
-| 💻 Technologies | ⚙️ Tools |
-|---|---|
-| Python | Linux |
-| Java | Bash |
-| C++ | Git |
-| C | GitHub |
-| JavaScript | VS Code |
-| TypeScript | Docker |
-| HTML5 | Postman |
-| CSS3 | MySQL |
-| React | PostgreSQL |
-| Node.js | |
-
----
-
-## 🏆 GitHub Achievements
+## 🏆 Logros de GitHub | GitHub achievements
 
 <div align="center">
 
 <a href="https://github.com/alexfloresmorales26-cmyk?tab=achievements">
-<img src="https://github.githubassets.com/assets/quickdraw-default-39c6aec8ff89.png" width="100" alt="Quickdraw Achievement" />
+<img src="https://github.githubassets.com/assets/quickdraw-default-39c6aec8ff89.png" width="100" alt="Logro Quickdraw de GitHub" />
 </a>
 
 </div>
 
----
-
-## 🌐 Conéctate conmigo
+## 📬 Conéctate conmigo | Connect with me
 
 <div align="center">
 
 <a href="mailto:alexfloresmorales26@gmail.com">
-<img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
+<img src="https://img.shields.io/badge/Gmail-C9A227?style=for-the-badge&logo=gmail&logoColor=black" alt="Correo de Gmail" />
 </a>
-
 <a href="https://github.com/alexfloresmorales26-cmyk">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="Perfil de GitHub" />
 </a>
-
 <a href="https://portfolio-web-phi-five-75.vercel.app/es/acerca">
-<img src="https://img.shields.io/badge/Portfolio-00CFE8?style=for-the-badge&logo=vercel&logoColor=black" alt="Portfolio" />
+<img src="https://img.shields.io/badge/Portafolio-C9A227?style=for-the-badge&logo=vercel&logoColor=black" alt="Portafolio personal" />
 </a>
 
-</div>
-
----
-
-<div align="center">
+<br/><br/>
 
 ### ⚡ CODE. LEARN. INNOVATE. REPEAT.
 
-**🤖 "Building the future with code, creativity and Artificial Intelligence."**
-
 *Aprendiendo, creando y evolucionando con cada línea de código.*
 
-<br/>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:090014,50:4B0082,100:00F0FF&height=120&section=footer" width="100%" alt="Footer" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:17130A,100:C9A227&height=120&section=footer" width="100%" alt="Banner ondulado dorado de cierre" />
 
 </div>
